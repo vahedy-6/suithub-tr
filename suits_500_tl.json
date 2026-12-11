@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-10 00:00:00",
+  "last_sync": "2026-12-11 00:00:00",
   "pierrecardin": [
     {
       "id": "pierrecardin_1",
@@ -8,262 +8,6 @@
       "brandName": "Pierre Cardin",
       "code": "PC-101",
       "officialSku": "PC-101",
-      "titleTR": "Siyah Slim Fit Mono Yaka Takım Elbise",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 5799.0,
-      "origTL": 8698.5,
-      "discountPct": 33,
-      "fit": "Slim Fit",
-      "color": "Siyah",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/siyah-slim-fit-takim-elbise-50325155-vr046/",
-      "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/04/28/1256260/e71aa7f3-58d6-49e9-a900-26bf65f24b95.jpg",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "pierrecardin_2",
-      "rank": 2,
-      "brandId": "pierrecardin",
-      "brandName": "Pierre Cardin",
-      "code": "PC-102",
-      "officialSku": "PC-102",
-      "titleTR": "Siyah Slim Fit Takım Elbise Şehirli Stil",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 17939.0,
-      "origTL": 26908.5,
-      "discountPct": 33,
-      "fit": "Slim Fit",
-      "color": "Siyah",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/siyah-slim-fit-takim-elbise-50317643-vr046/",
-      "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/12/07/1188326/d5340854-cf06-444c-bc2a-3142765c22c0.jpg",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "pierrecardin_3",
-      "rank": 3,
-      "brandId": "pierrecardin",
-      "brandName": "Pierre Cardin",
-      "code": "PC-103",
-      "officialSku": "PC-103",
-      "titleTR": "Füme Slim Fit Ekose Takım Elbise",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 9998.0,
-      "origTL": 14997.0,
-      "discountPct": 33,
-      "fit": "Slim Fit",
-      "color": "Gri",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/fume-slim-fit-takim-elbise-50279140-vr058-4/",
-      "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2023/08/15/917505/dfc1b084-42ca-4493-893d-0188796d56d5.jpg",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "pierrecardin_4",
-      "rank": 4,
-      "brandId": "pierrecardin",
-      "brandName": "Pierre Cardin",
-      "code": "PC-104",
-      "officialSku": "PC-104",
-      "titleTR": "Lacivert Extra Slim Fit Takım Elbise Kumaş Karışımlı Şehirli Stil",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 17645.0,
-      "origTL": 26467.5,
-      "discountPct": 33,
-      "fit": "Slim Fit",
-      "color": "Lacivert",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/lacivert-ex-slim-fit-takim-elbise-50292223-vr033/",
-      "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/08/10/1086141/31edb00e-8a89-4bb2-b9c9-6bd3811b9855.jpg",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "pierrecardin_5",
-      "rank": 5,
-      "brandId": "pierrecardin",
-      "brandName": "Pierre Cardin",
-      "code": "PC-105",
-      "officialSku": "PC-105",
-      "titleTR": "Füme Extra Slim Fit Kırlangıç Yaka Çizgili Takım Elbise",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 6499.0,
-      "origTL": 9748.5,
-      "discountPct": 33,
-      "fit": "Slim Fit",
-      "color": "Gri",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/fume-ex-slim-fit-takim-elbise-50325234-vr058-1/",
-      "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/07/22/1256247/90980c2d-7a8f-43c0-97e5-15f5bf6610aa.jpg",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "pierrecardin_6",
-      "rank": 6,
-      "brandId": "pierrecardin",
-      "brandName": "Pierre Cardin",
-      "code": "PC-106",
-      "officialSku": "PC-106",
-      "titleTR": "Lacivert Extra Slim Fit Çizgili Kruvaze Takım Elbise",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 6499.0,
-      "origTL": 9748.5,
-      "discountPct": 33,
-      "fit": "Kruvaze",
-      "color": "Lacivert",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/lacivert-ex-slim-fit-takim-elbise-50325157-vr033-2/",
-      "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/04/28/1257466/9a631287-cbb3-4b45-9f0c-f2bf545519e8.jpg",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "pierrecardin_7",
-      "rank": 7,
-      "brandId": "pierrecardin",
-      "brandName": "Pierre Cardin",
-      "code": "PC-107",
-      "officialSku": "PC-107",
-      "titleTR": "Lacivert Ekstra Slim Fit Çizgili Takım Elbise Klasik Stil",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 10498.0,
-      "origTL": 15747.0,
-      "discountPct": 33,
-      "fit": "Slim Fit",
-      "color": "Lacivert",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/lacivert-ex-slim-fit-takim-elbise-50276879-vr033/",
-      "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2023/08/26/925238/02965c93-5b72-42f9-a887-dec27e7da85b.jpg",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "pierrecardin_8",
-      "rank": 8,
-      "brandId": "pierrecardin",
-      "brandName": "Pierre Cardin",
-      "code": "PC-108",
-      "officialSku": "PC-108",
-      "titleTR": "Kahverengi Slim Fit Takım Elbise Modern Stil",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 5999.0,
-      "origTL": 8998.5,
-      "discountPct": 33,
-      "fit": "Slim Fit",
-      "color": "Gri",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/kahverengi-slim-fit-takim-elbise-50292221-vr029-1/",
-      "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2024/06/26/1036841/602cece3-c820-47dc-85f0-92f29abb335d.jpg",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
-        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "pierrecardin_9",
-      "rank": 9,
-      "brandId": "pierrecardin",
-      "brandName": "Pierre Cardin",
-      "code": "PC-109",
-      "officialSku": "PC-109",
       "titleTR": "Koyu Mavi Ex. Slim Fit Çizgili Takım Elbise",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 4319.0,
@@ -290,24 +34,24 @@
       "isNewArrival": false
     },
     {
-      "id": "pierrecardin_10",
-      "rank": 10,
+      "id": "pierrecardin_2",
+      "rank": 2,
       "brandId": "pierrecardin",
       "brandName": "Pierre Cardin",
-      "code": "PC-110",
-      "officialSku": "PC-110",
-      "titleTR": "Siyah Extra Slim Fit Çizgili Kruvaze Takım Elbise Modern Stil",
+      "code": "PC-102",
+      "officialSku": "PC-102",
+      "titleTR": "Füme Extra Slim Fit Kırlangıç Yaka Çizgili Takım Elbise",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 9999.0,
-      "origTL": 14998.5,
+      "priceTL": 6499.0,
+      "origTL": 9748.5,
       "discountPct": 33,
-      "fit": "Kruvaze",
-      "color": "Siyah",
+      "fit": "Slim Fit",
+      "color": "Gri",
       "colorFA": "رنگ اصلی کاتالوگ",
       "fabric": "کالکشن رسمی برند",
-      "url": "https://www.pierrecardin.com.tr/siyah-ex-slim-fit-takim-elbise-50316758-vr046/",
+      "url": "https://www.pierrecardin.com.tr/fume-ex-slim-fit-takim-elbise-50325234-vr058-1/",
       "images": [
-        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/03/25/1247657/74cf35ce-bc3e-4ecc-85f5-36af89d028f7.jpg",
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/07/22/1256247/90980c2d-7a8f-43c0-97e5-15f5bf6610aa.jpg",
         "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
         "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
       ],
@@ -322,12 +66,140 @@
       "isNewArrival": false
     },
     {
-      "id": "pierrecardin_11",
-      "rank": 11,
+      "id": "pierrecardin_3",
+      "rank": 3,
       "brandId": "pierrecardin",
       "brandName": "Pierre Cardin",
-      "code": "PC-111",
-      "officialSku": "PC-111",
+      "code": "PC-103",
+      "officialSku": "PC-103",
+      "titleTR": "Lacivert Extra Slim Fit Çizgili Kruvaze Takım Elbise",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 6499.0,
+      "origTL": 9748.5,
+      "discountPct": 33,
+      "fit": "Kruvaze",
+      "color": "Lacivert",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.pierrecardin.com.tr/lacivert-ex-slim-fit-takim-elbise-50325157-vr033-2/",
+      "images": [
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/04/28/1257466/9a631287-cbb3-4b45-9f0c-f2bf545519e8.jpg",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": false
+    },
+    {
+      "id": "pierrecardin_4",
+      "rank": 4,
+      "brandId": "pierrecardin",
+      "brandName": "Pierre Cardin",
+      "code": "PC-104",
+      "officialSku": "PC-104",
+      "titleTR": "Füme Slim Fit Ekose Takım Elbise",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 9998.0,
+      "origTL": 14997.0,
+      "discountPct": 33,
+      "fit": "Slim Fit",
+      "color": "Gri",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.pierrecardin.com.tr/fume-slim-fit-takim-elbise-50279140-vr058-4/",
+      "images": [
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2023/08/15/917505/dfc1b084-42ca-4493-893d-0188796d56d5.jpg",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": false
+    },
+    {
+      "id": "pierrecardin_5",
+      "rank": 5,
+      "brandId": "pierrecardin",
+      "brandName": "Pierre Cardin",
+      "code": "PC-105",
+      "officialSku": "PC-105",
+      "titleTR": "Siyah Slim Fit Takım Elbise Şehirli Stil",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 17939.0,
+      "origTL": 26908.5,
+      "discountPct": 33,
+      "fit": "Slim Fit",
+      "color": "Siyah",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.pierrecardin.com.tr/siyah-slim-fit-takim-elbise-50317643-vr046/",
+      "images": [
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/12/07/1188326/d5340854-cf06-444c-bc2a-3142765c22c0.jpg",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": false
+    },
+    {
+      "id": "pierrecardin_6",
+      "rank": 6,
+      "brandId": "pierrecardin",
+      "brandName": "Pierre Cardin",
+      "code": "PC-106",
+      "officialSku": "PC-106",
+      "titleTR": "Siyah Slim Fit Mono Yaka Takım Elbise",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 5799.0,
+      "origTL": 8698.5,
+      "discountPct": 33,
+      "fit": "Slim Fit",
+      "color": "Siyah",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.pierrecardin.com.tr/siyah-slim-fit-takim-elbise-50325155-vr046/",
+      "images": [
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/04/28/1256260/e71aa7f3-58d6-49e9-a900-26bf65f24b95.jpg",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": false
+    },
+    {
+      "id": "pierrecardin_7",
+      "rank": 7,
+      "brandId": "pierrecardin",
+      "brandName": "Pierre Cardin",
+      "code": "PC-107",
+      "officialSku": "PC-107",
       "titleTR": "Lacivert Ekstra Slim Fit Spor Takım Elbise",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 11248.0,
@@ -354,12 +226,12 @@
       "isNewArrival": false
     },
     {
-      "id": "pierrecardin_12",
-      "rank": 12,
+      "id": "pierrecardin_8",
+      "rank": 8,
       "brandId": "pierrecardin",
       "brandName": "Pierre Cardin",
-      "code": "PC-112",
-      "officialSku": "PC-112",
+      "code": "PC-108",
+      "officialSku": "PC-108",
       "titleTR": "Lacivert Slim Fit Takım Elbise Kumaş Karışımlı Seçkin Görünüm",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 4444.0,
@@ -372,6 +244,134 @@
       "url": "https://www.pierrecardin.com.tr/lacivert-slim-fit-takim-elbise-50274387-vr033/",
       "images": [
         "https://25d163-pcardin.akinoncloudcdn.com/products/2023/09/23/929077/d12d8d2f-7c1f-4a00-b4a2-739b0848d35d.jpg",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": false
+    },
+    {
+      "id": "pierrecardin_9",
+      "rank": 9,
+      "brandId": "pierrecardin",
+      "brandName": "Pierre Cardin",
+      "code": "PC-109",
+      "officialSku": "PC-109",
+      "titleTR": "Siyah Extra Slim Fit Çizgili Kruvaze Takım Elbise Modern Stil",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 9999.0,
+      "origTL": 14998.5,
+      "discountPct": 33,
+      "fit": "Kruvaze",
+      "color": "Siyah",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.pierrecardin.com.tr/siyah-ex-slim-fit-takim-elbise-50316758-vr046/",
+      "images": [
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/03/25/1247657/74cf35ce-bc3e-4ecc-85f5-36af89d028f7.jpg",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": false
+    },
+    {
+      "id": "pierrecardin_10",
+      "rank": 10,
+      "brandId": "pierrecardin",
+      "brandName": "Pierre Cardin",
+      "code": "PC-110",
+      "officialSku": "PC-110",
+      "titleTR": "Lacivert Extra Slim Fit Takım Elbise Kumaş Karışımlı Şehirli Stil",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 17645.0,
+      "origTL": 26467.5,
+      "discountPct": 33,
+      "fit": "Slim Fit",
+      "color": "Lacivert",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.pierrecardin.com.tr/lacivert-ex-slim-fit-takim-elbise-50292223-vr033/",
+      "images": [
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2026/08/10/1086141/31edb00e-8a89-4bb2-b9c9-6bd3811b9855.jpg",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": false
+    },
+    {
+      "id": "pierrecardin_11",
+      "rank": 11,
+      "brandId": "pierrecardin",
+      "brandName": "Pierre Cardin",
+      "code": "PC-111",
+      "officialSku": "PC-111",
+      "titleTR": "Lacivert Ekstra Slim Fit Çizgili Takım Elbise Klasik Stil",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 10498.0,
+      "origTL": 15747.0,
+      "discountPct": 33,
+      "fit": "Slim Fit",
+      "color": "Lacivert",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.pierrecardin.com.tr/lacivert-ex-slim-fit-takim-elbise-50276879-vr033/",
+      "images": [
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2023/08/26/925238/02965c93-5b72-42f9-a887-dec27e7da85b.jpg",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
+        "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": false
+    },
+    {
+      "id": "pierrecardin_12",
+      "rank": 12,
+      "brandId": "pierrecardin",
+      "brandName": "Pierre Cardin",
+      "code": "PC-112",
+      "officialSku": "PC-112",
+      "titleTR": "Kahverengi Slim Fit Takım Elbise Modern Stil",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 5999.0,
+      "origTL": 8998.5,
+      "discountPct": 33,
+      "fit": "Slim Fit",
+      "color": "Gri",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.pierrecardin.com.tr/kahverengi-slim-fit-takim-elbise-50292221-vr029-1/",
+      "images": [
+        "https://25d163-pcardin.akinoncloudcdn.com/products/2024/06/26/1036841/602cece3-c820-47dc-85f0-92f29abb335d.jpg",
         "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/fav-pc-1-1792479161.png",
         "https://web-image.useinsider.com/pierrecardintr/defaultImageLibrary/Quickview%20Icon-1792479251.png"
       ],
@@ -415,7 +415,7 @@
         "54",
         "56"
       ],
-      "isNewArrival": true
+      "isNewArrival": false
     },
     {
       "id": "pierrecardin_14",
@@ -479,7 +479,7 @@
         "54",
         "56"
       ],
-      "isNewArrival": true
+      "isNewArrival": false
     }
   ],
   "babaterzi": [
