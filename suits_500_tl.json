@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-22 00:00:00",
+  "last_sync": "2026-12-23 00:00:00",
   "pierrecardin": [
     {
       "id": "pierrecardin_1",
@@ -538,7 +538,6 @@
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm115/WhatsApp-Image-2026-06-07-at-13.39.54-293x439w.jpg",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm123/Ekran-goruntusuu2025-02-22-183445-293x439w.png",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm123/Ekran-goruntusuu2025-02-22-183359-293x439h.png",
-        "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm123/IMG_7895-293x439h.jpg",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm155/IMG_8636-293x439w.PNG",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/260607110636/IMG_7423-293x439w.PNG",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm132/IMG_7905-293x439w.PNG",
@@ -547,6 +546,7 @@
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm150/IMG_7596-(1)-293x439w.PNG",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm150/IMG_7596-293x439w.PNG",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm150/IMG_7424-293x439w.PNG",
+        "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm136/IMG_7896.JPG-293x439w.jpg",
         "https://www.babaterzi.com/image/cache/catalog/bilgi/kart-30x30-30x30.png",
         "https://www.babaterzi.com/image/cache/catalog/bilgi/kampanyalar-30x30-30x30.png",
         "https://www.babaterzi.com/image/cache/catalog/bilgi/kargo-30x30-30x30.png",
@@ -612,7 +612,6 @@
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm115/WhatsApp-Image-2026-06-07-at-13.39.54-293x439w.jpg",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm123/Ekran-goruntusuu2025-02-22-183445-293x439w.png",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm123/Ekran-goruntusuu2025-02-22-183359-293x439h.png",
-        "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm123/IMG_7895-293x439h.jpg",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm155/IMG_8636-293x439w.PNG",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/260607110636/IMG_7423-293x439w.PNG",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm132/IMG_7905-293x439w.PNG",
@@ -620,7 +619,8 @@
         "https://www.babaterzi.com/image/cache/catalog/IMG_7901-293x439w.PNG",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm150/IMG_7596-(1)-293x439w.PNG",
         "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm150/IMG_7596-293x439w.PNG",
-        "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm150/IMG_7424-293x439w.PNG"
+        "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm150/IMG_7424-293x439w.PNG",
+        "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm136/IMG_7896.JPG-293x439w.jpg"
       ],
       "sizes": [
         "46",
@@ -1133,36 +1133,6 @@
       "brandName": "Baba Terzi",
       "code": "BT-119",
       "officialSku": "BT-119",
-      "titleTR": "SLİMFİT ÇİZGİLİ KOYU KAHVERENGİ KRUVAZE TAKIM ELBİSE",
-      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 3520.0,
-      "origTL": 5280.0,
-      "discountPct": 33,
-      "fit": "Kruvaze",
-      "color": "Gri",
-      "colorFA": "رنگ اصلی کاتالوگ",
-      "fabric": "کالکشن رسمی برند",
-      "url": "https://www.babaterzi.com/takim-elbise/slimfit-cizgili-koyu-kahverengi-kruvaze-takim-elbise",
-      "images": [
-        "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm123/IMG_7895-293x439h.jpg"
-      ],
-      "sizes": [
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "56"
-      ],
-      "isNewArrival": false
-    },
-    {
-      "id": "babaterzi_20",
-      "rank": 20,
-      "brandId": "babaterzi",
-      "brandName": "Baba Terzi",
-      "code": "BT-120",
-      "officialSku": "BT-120",
       "titleTR": "SLİMFİT ÇİZGİLİ SİYAH KRUVAZE TAKIM ELBİSE",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 5500.0,
@@ -1187,12 +1157,12 @@
       "isNewArrival": false
     },
     {
-      "id": "babaterzi_21",
-      "rank": 21,
+      "id": "babaterzi_20",
+      "rank": 20,
       "brandId": "babaterzi",
       "brandName": "Baba Terzi",
-      "code": "BT-121",
-      "officialSku": "BT-121",
+      "code": "BT-120",
+      "officialSku": "BT-120",
       "titleTR": "SLİMFİT DOKULU YEŞİL TAKIM ELBİSE",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 4510.0,
@@ -1217,12 +1187,12 @@
       "isNewArrival": false
     },
     {
-      "id": "babaterzi_22",
-      "rank": 22,
+      "id": "babaterzi_21",
+      "rank": 21,
       "brandId": "babaterzi",
       "brandName": "Baba Terzi",
-      "code": "BT-122",
-      "officialSku": "BT-122",
+      "code": "BT-121",
+      "officialSku": "BT-121",
       "titleTR": "SLİMFİT JOGGER ANTRASİT TAKIM ELBİSE",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 3000.0,
@@ -1247,12 +1217,12 @@
       "isNewArrival": false
     },
     {
-      "id": "babaterzi_23",
-      "rank": 23,
+      "id": "babaterzi_22",
+      "rank": 22,
       "brandId": "babaterzi",
       "brandName": "Baba Terzi",
-      "code": "BT-123",
-      "officialSku": "BT-123",
+      "code": "BT-122",
+      "officialSku": "BT-122",
       "titleTR": "SLİMFİT KIRÇILLI AÇIK GRİ TAKIM ELBSİE",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 3000.0,
@@ -1278,12 +1248,12 @@
       "isNewArrival": false
     },
     {
-      "id": "babaterzi_24",
-      "rank": 24,
+      "id": "babaterzi_23",
+      "rank": 23,
       "brandId": "babaterzi",
       "brandName": "Baba Terzi",
-      "code": "BT-124",
-      "officialSku": "BT-124",
+      "code": "BT-123",
+      "officialSku": "BT-123",
       "titleTR": "SLİMFİT KIRÇILLI GRİ TAKIM ELBİSE",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 3000.0,
@@ -1309,12 +1279,12 @@
       "isNewArrival": false
     },
     {
-      "id": "babaterzi_25",
-      "rank": 25,
+      "id": "babaterzi_24",
+      "rank": 24,
       "brandId": "babaterzi",
       "brandName": "Baba Terzi",
-      "code": "BT-125",
-      "officialSku": "BT-125",
+      "code": "BT-124",
+      "officialSku": "BT-124",
       "titleTR": "SLİMFİT KIRÇILLI LAİVERT TAKIM ELBİSE",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
       "priceTL": 3000.0,
@@ -1337,6 +1307,36 @@
         "56"
       ],
       "isNewArrival": false
+    },
+    {
+      "id": "babaterzi_25",
+      "rank": 25,
+      "brandId": "babaterzi",
+      "brandName": "Baba Terzi",
+      "code": "BT-125",
+      "officialSku": "BT-125",
+      "titleTR": "SLİMFİT KİREMİT RENGİ TAKIM ELBİSE",
+      "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
+      "priceTL": 3000.0,
+      "origTL": 4500.0,
+      "discountPct": 33,
+      "fit": "Slim Fit",
+      "color": "Gri",
+      "colorFA": "رنگ اصلی کاتالوگ",
+      "fabric": "کالکشن رسمی برند",
+      "url": "https://www.babaterzi.com/takim-elbise/slimfit-kiremit-rengi-takim-elbise",
+      "images": [
+        "https://www.babaterzi.com/image/cache/catalog/urunler/2026/tkm136/IMG_7896.JPG-293x439w.jpg"
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "isNewArrival": true
     }
   ],
   "damattween": [],
@@ -1350,8 +1350,8 @@
       "officialSku": "DS-101",
       "titleTR": "TÜMÜNÜ GÖR",
       "titleFA": "کت و شلوار اورجینال بروزرسانی‌شده از سایت رسمی",
-      "priceTL": 3629.45,
-      "origTL": 5444.174999999999,
+      "priceTL": 3959.4,
+      "origTL": 5939.1,
       "discountPct": 33,
       "fit": "Slim Fit",
       "color": "Gri",
@@ -1371,6 +1371,8 @@
         "https://d5e14a-damat.akinoncloudcdn.com/products/2025/08/27/14813/702f182a-48b4-4fb0-9b58-35bee3857a67.jpg",
         "https://d5e14a-damat.akinoncloudcdn.com/cms/2023/02/02/9e8405cd-52be-4ba3-bf03-0824a32394ce.png",
         "https://d5e14a-damat.akinoncloudcdn.com/cms/2023/02/02/acde8a32-982e-4eb3-8b00-caf128d4d46a.png",
+        "https://d5e14a-damat.akinoncloudcdn.com/cms/2023/06/14/59675f0a-7f53-4db9-803d-221364f1ba1e.png",
+        "https://d5e14a-damat.akinoncloudcdn.com/cms/2023/06/14/f2f77f2f-9178-4904-b4e9-21833e4e586d.png",
         "https://cdnydm.com/permedia/zf1ZLkH-T1esg3R8P7eptg.png?size=109x88",
         "https://d5e14a-damat.akinoncloudcdn.com/products/2026/10/09/1466975/de39a222-3301-4c98-9e33-5f4a2325aa74_size900x1350.jpg",
         "https://d5e14a-damat.akinoncloudcdn.com/products/2026/10/09/1466975/53b3eff0-79ad-4787-800d-a92b33efa1d0.jpg",
